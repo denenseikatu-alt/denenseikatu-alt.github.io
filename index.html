@@ -2,18 +2,33 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<title>暮らしと神社の情報ハブ｜田園生活</title>
+<title>暮らしと神社の情報ハブ｜参拝の作法・ご利益・季節の行事</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="神社参拝の作法やご利益、日本の暮らしにまつわる文化を、やさしくまとめた情報ハブです。神社マッチング診断もこちらから。">
+<meta name="description" content="神社参拝の作法・ご利益・季節の行事・神社と寺のちがいなど、日本の暮らしにまつわる神社文化を、やさしい言葉でまとめた情報ハブです。神社マッチング診断・読みもの一覧はこちらから。">
+<link rel="canonical" href="https://denenseikatu-alt.github.io/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:title" content="暮らしと神社の情報ハブ｜参拝の作法・ご利益・季節の行事">
+<meta property="og:description" content="神社参拝の作法やご利益、季節の行事、神社と寺のちがいなど、暮らしのなかの神社文化をやさしく紹介する情報ハブ。">
+<meta property="og:url" content="https://denenseikatu-alt.github.io/">
+<meta name="twitter:card" content="summary">
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5612491528019016" crossorigin="anonymous"></script>
 <style>
-  :root{--accent:#7a5c3e;--bg:#faf7f2;--card:#fff;--text:#33302c;--sub:#6b655d}
+  :root{--accent:#7a5c3e;--bg:#faf7f2;--card:#fff;--text:#33302c;--sub:#6b655d;--line:#e8e0d4}
   *{box-sizing:border-box}
   body{margin:0;font-family:"Hiragino Mincho ProN","Yu Mincho",serif;background:var(--bg);color:var(--text);line-height:1.9}
-  header{background:linear-gradient(135deg,#8a6a47,#5e4a32);color:#fff;padding:56px 20px;text-align:center}
-  header h1{margin:0;font-size:1.8rem;letter-spacing:.05em}
-  header p{margin:14px auto 0;max-width:640px;color:#f2e9dc;font-size:1rem}
+  a{color:var(--accent)}
+  a:hover{color:#5e4a32}
+  .site-header{background:#fff;border-bottom:1px solid var(--line);padding:14px 20px;position:sticky;top:0;z-index:10}
+  .site-header .wrap{max-width:960px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  .site-header .logo{font-weight:600;color:var(--accent);text-decoration:none;font-size:1.05rem}
+  .site-header nav{display:flex;gap:14px;flex-wrap:wrap}
+  .site-header nav a{color:var(--text);text-decoration:none;font-size:.95rem}
+  .site-header nav a:hover{color:var(--accent)}
+  header.hero{background:linear-gradient(135deg,#8a6a47,#5e4a32);color:#fff;padding:56px 20px;text-align:center}
+  header.hero h1{margin:0;font-size:1.9rem;letter-spacing:.05em}
+  header.hero p{margin:14px auto 0;max-width:640px;color:#f2e9dc;font-size:1rem}
   main{max-width:840px;margin:0 auto;padding:32px 20px 64px}
   .card{background:var(--card);border-radius:14px;padding:28px 26px;margin:22px 0;box-shadow:0 2px 14px rgba(0,0,0,.05)}
   .card h2{font-size:1.25rem;color:var(--accent);margin:0 0 12px;border-bottom:2px solid #ecdfce;padding-bottom:8px}
@@ -22,44 +37,90 @@
   .cta{display:inline-block;margin-top:10px;background:var(--accent);color:#fff;text-decoration:none;padding:12px 26px;border-radius:30px;font-size:1rem}
   .cta:hover{background:#5e4a32}
   ul{padding-left:1.2em}
-  footer{text-align:center;color:var(--sub);font-size:.85rem;padding:28px 20px;border-top:1px solid #e8e0d4}
+  .articles{list-style:none;padding:0;margin:0}
+  .articles li{border-top:1px solid #ecdfce;padding:18px 0}
+  .articles li:first-child{border-top:none;padding-top:0}
+  .articles a{text-decoration:none;color:var(--accent);font-weight:600;font-size:1.05rem}
+  .articles p{margin:6px 0 0;color:var(--sub);font-size:.95rem}
+  footer{border-top:1px solid var(--line);color:var(--sub);font-size:.85rem;padding:28px 20px}
+  footer .wrap{max-width:840px;margin:0 auto}
+  footer nav{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:14px}
+  footer nav a{color:var(--sub);text-decoration:none}
+  footer nav a:hover{color:var(--accent)}
   .note{font-size:.85rem;color:var(--sub);margin-top:18px}
+  .fdisc{font-size:.78rem;line-height:1.8;margin:0 0 8px}
 </style>
 </head>
 <body>
-<header>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/">⛩ 暮らしと神社の情報ハブ</a>
+    <nav>
+      <a href="/">ホーム</a>
+      <a href="/column/">読みもの</a>
+      <a href="/jinja-matching/">神社マッチング</a>
+      <a href="/about/">運営者</a>
+      <a href="/contact/">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<header class="hero">
   <h1>暮らしと神社の情報ハブ</h1>
   <p>日本の四季や神社にまつわる文化を、肩の力を抜いて楽しむための小さな読みもの集です。</p>
 </header>
+
 <main>
   <div class="card">
     <h2>はじめに</h2>
-    <p class="lead">神社は、古くから日本の暮らしのなかで人々が手を合わせ、季節の節目を確かめてきた場所です。このサイトでは、参拝の作法やご利益の考え方、神社とお寺の違いといった「知っておくと参拝がもっと楽しくなる」話題を、やさしい言葉でまとめています。難しい決まりごとを覚えるためではなく、その背景にある考え方にふれることで、日々の暮らしに小さなゆとりが生まれればと考えています。</p>
+    <p class="lead">神社は、古くから日本の暮らしのなかで人々が手を合わせ、季節の節目を確かめてきた場所です。このサイトでは、参拝の作法やご利益の考え方、神社とお寺の違い、季節ごとの行事といった「知っておくと参拝がもっと楽しくなる」話題を、やさしい言葉でまとめています。難しい決まりごとを暗記するためではなく、その背景にある考え方にふれることで、日々の暮らしに小さなゆとりが生まれればと考えています。</p>
+    <p>神社の作法や解釈は、地域や神社ごとに独自の伝えがあります。本サイトの内容は「多くの神社で見られる一般的な傾向」を紹介するもので、現地の案内や社務所の説明がある場合はそちらを優先していただくのが安心です。</p>
   </div>
 
   <div class="card">
-    <h2>⛩ 神社参拝の基本的な作法</h2>
-    <h3>鳥居のくぐり方</h3>
-    <p>鳥居は神域と人の世界の境目とされています。くぐる前に軽く一礼し、参道の中央（正中）は神様の通り道と考えて、やや端を歩くのが古くからの作法と言われています。</p>
-    <h3>手水（てみず）で心身を清める</h3>
-    <p>手水舎では、右手で柄杓を取り左手を清め、次に持ち替えて右手を清め、再び右手に持ち替えて左手に水を受け口をすすぐ——という流れが一般的です。最後に柄杓を立てて柄を洗い、元に戻します。</p>
-    <h3>二礼二拍手一礼</h3>
-    <p>多くの神社では、賽銭を納めたあと二回深くお辞儀をし、二回手を打ち、感謝や願いを心の中で伝えてから最後にもう一度お辞儀をします。神社によって作法が異なる場合もあるため、現地の案内に従うとよいでしょう。</p>
-  </div>
-
-  <div class="card">
-    <h2>🙏 ご利益（ご神徳）という考え方</h2>
-    <p>「ご利益」とは、神様の働きによって授かるとされる恵みを指す言葉です。縁結び、健康、学業、商売繁盛など、祀られている神様の由緒によってさまざまに語られてきました。これは何かを保証するものではなく、参拝を通じて自分の願いや今の気持ちを見つめ直す——そんな心の整理の機会として親しまれてきた側面もあります。</p>
-  </div>
-
-  <div class="card">
-    <h2>📿 神社とお寺のちがい</h2>
-    <ul>
-      <li><strong>神社</strong>は神道にもとづき、自然や祖先などの「神」を祀ります。入口には鳥居があります。</li>
-      <li><strong>お寺</strong>は仏教にもとづき、仏像を本尊として祀ります。入口には山門があります。</li>
-      <li>参拝作法も異なり、お寺では拍手は打たず、静かに合掌するのが一般的です。</li>
+    <h2>📚 読みもの（コラム一覧）</h2>
+    <p>暮らしと神社をつなぐ小さな読みものを、じっくり書き下ろしでお届けしています。</p>
+    <ul class="articles">
+      <li>
+        <a href="/column/sanpai-saho/">神社参拝の作法をやさしく解説──鳥居・手水・拝礼の流れと考え方</a>
+        <p>鳥居のくぐり方から手水舎での清めかた、二礼二拍手一礼までを、動作の意味とともに整理します。</p>
+      </li>
+      <li>
+        <a href="/column/jinja-tera-chigai/">神社と寺のちがい──成り立ちと作法から読み解く</a>
+        <p>「鳥居があるか山門があるか」だけでは語りきれない、神道と仏教それぞれの背景を丁寧にほどきます。</p>
+      </li>
+      <li>
+        <a href="/column/torii-sando/">鳥居と参道──神社の空間デザインが伝えるもの</a>
+        <p>境内は「歩くうちに気持ちがととのう」ようにできています。鳥居と参道の設計思想を読み解きます。</p>
+      </li>
+      <li>
+        <a href="/column/omamori-goshuin/">お守り・お札・御朱印との付き合い方</a>
+        <p>いただいたお守りの持ちかた、古いお札の返しかた、御朱印を受けるときのマナーをまとめました。</p>
+      </li>
+      <li>
+        <a href="/column/kisetsu-jinja-gyoji/">季節の神社行事──初詣から夏越の祓、大祓まで</a>
+        <p>正月・節分・夏越の祓・七五三・大祓など、暮らしの節目を支えてきた神社の年中行事をたどります。</p>
+      </li>
+      <li>
+        <a href="/column/engimono-tabu/">縁起物とタブー──神社まわりの言い伝えを整理する</a>
+        <p>破魔矢・熊手・絵馬などの縁起物と、参拝時に避けたいとされる振る舞いを、由来とともに紹介します。</p>
+      </li>
+      <li>
+        <a href="/column/gosaijin-goriyaku/">御祭神とご利益の関係を整理する</a>
+        <p>祀られている神様の由緒と、そこから語られてきたご利益のつながりを、代表的な例で読み解きます。</p>
+      </li>
     </ul>
-    <p>どちらも日本人の暮らしに長く根づいてきた場所で、両者がならんで親しまれてきた歴史があります。</p>
+    <p style="margin-top:22px"><a href="/column/">読みもの一覧をすべて見る →</a></p>
+  </div>
+
+  <div class="card">
+    <h2>⛩ このサイトで扱っている話題</h2>
+    <h3>参拝の作法とその背景</h3>
+    <p>鳥居・手水・拝礼といった動作は、単なる決まりごとではなく、身をととのえて神様の前に立つための小さな所作の積み重ねです。「なぜそうするのか」を知ると、初めての神社でも自然に振る舞いが整っていきます。</p>
+    <h3>ご利益と御祭神の考え方</h3>
+    <p>ご利益は、その神社に祀られている神様の由緒と結びついて語られてきました。何かを保証するものではなく、参拝を通じて自分の願いや今の気持ちを見つめ直す機会として、暮らしのなかで親しまれてきた側面があります。</p>
+    <h3>季節の行事と暮らしの節目</h3>
+    <p>初詣・節分・夏越の祓・七五三・大祓など、神社の年中行事は、季節の移り変わりや人生の節目に寄り添うようにかたちづくられてきました。行事を知ると、参拝の時期そのものが少し味わい深くなります。</p>
   </div>
 
   <div class="card" style="text-align:center">
@@ -68,10 +129,29 @@
     <a class="cta" href="/jinja-matching/">神社マッチング診断をはじめる →</a>
   </div>
 
-  <p class="note">※本サイトの内容は一般的な文化・慣習の紹介であり、特定の効果や結果を保証するものではありません。参拝の作法は地域や神社によって異なる場合があります。</p>
+  <div class="card">
+    <h2>このサイトについて</h2>
+    <p>「暮らしと神社の情報ハブ」は、日本の生活文化に根づいてきた神社という場を、肩の力を抜いて楽しみながら知ることを目的として運営しています。運営方針・執筆姿勢・情報の取扱いは<a href="/about/">運営者情報</a>ページに、個人情報や広告の扱いは<a href="/privacy/">プライバシーポリシー</a>にまとめています。記述の訂正・ご意見は<a href="/contact/">お問い合わせフォーム</a>からお寄せください。</p>
+  </div>
+
+  <p class="note">※本サイトの内容は一般的な文化・慣習の紹介であり、特定の効果や結果を保証するものではありません。参拝の作法や解釈は地域・神社・宗派によって異なる場合があります。</p>
 </main>
+
 <footer>
-  © 2026 田園生活 ｜ 暮らしと神社の情報ハブ
+  <div class="wrap">
+    <nav>
+      <a href="/">ホーム</a>
+      <a href="/column/">読みもの一覧</a>
+      <a href="/jinja-matching/">神社マッチング診断</a>
+      <a href="/about/">運営者情報</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="/contact/">お問い合わせ</a>
+    </nav>
+    <p class="fdisc">［広告について］本サイトはGoogleアドセンス等の第三者配信の広告を利用しています。広告の有無によって記事の内容や紹介する神社が変わることはありません。</p>
+    <p class="fdisc">［免責事項］本サイトの内容は一般的な文化・慣習の紹介であり、願いの成就・運勢・健康・金銭・人間関係など特定の効果や結果を保証するものではありません。参拝の作法や解釈は地域・神社・宗派により異なるため、現地の案内や社務所の説明を優先してください。掲載情報は公開時点のものです。</p>
+    <p class="fdisc">［運営者］田園生活（個人事業／日本国内）　運営統括責任者：ヒロ　連絡先：denenseikatu@gmail.com（<a href="/contact/">お問い合わせ</a>）</p>
+    <p>© 2026 暮らしと神社の情報ハブ</p>
+  </div>
 </footer>
 </body>
 </html>
